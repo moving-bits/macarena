@@ -1,0 +1,18 @@
+# build output
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+
+# assets folder
+assets/
+
+# IDE settings
+.vs/
+.idea/
+*.user
+*.suo
+
+# ignore Claude internal files
+.claude/
